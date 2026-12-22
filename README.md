@@ -1,5 +1,14 @@
 # 📱 Minha Carteira
 
+<p align="center">
+  <img src="icon.png" width="96" alt="Ícone do Minha Carteira">
+</p>
+
+<p align="center">
+  <a href="https://github.com/jegbk/minha-carteira-apk/releases/latest"><img src="https://img.shields.io/github/v/release/jegbk/minha-carteira-apk?style=for-the-badge&display_name=tag&label=vers%C3%A3o&color=2ea44f" alt="Versão"></a>
+  <a href="#-requisitos"><img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+"></a>
+</p>
+
 App Android de controle financeiro pessoal para acompanhar suas receitas e despesas de forma simples, direto do celular — sem complicar o dia a dia.
 
 > **Projeto pessoal em desenvolvimento.** Este repositório é o canal oficial de distribuição do APK: cada versão publicada aqui é a versão para baixar e testar.
@@ -9,11 +18,6 @@ App Android de controle financeiro pessoal para acompanhar suas receitas e despe
 [**Baixar a versão mais recente do APK**](https://github.com/jegbk/minha-carteira-apk/releases/latest/download/Minha-Carteira.apk)
 
 Ou navegue pelas [releases publicadas](https://github.com/jegbk/minha-carteira-apk/releases) para baixar uma versão específica.
-
-| | |
-|---|---|
-| **Versão atual** | 1.5.2 |
-| **Publicada em** | 22/12/2026 |
 
 ## 📲 Como instalar
 
