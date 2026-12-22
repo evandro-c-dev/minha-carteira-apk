@@ -1,0 +1,30 @@
+# Android / Gradle
+.gradle/
+build/
+*/build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APKs e artefatos locais (o APK oficial vive nas Releases, não no Git)
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Segurança — nunca versionar
+*.jks
+*.keystore
+keystore.properties
+*.pem
+*.key
+
+# IDEs e SO
+.vscode/
+*.log
+.DS_Store
+Thumbs.db

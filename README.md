@@ -1,2 +1,49 @@
-# minha-carteira-apk
-Download do APK do app Minha Carteira
+# 📱 Minha Carteira
+
+App Android de controle financeiro pessoal para acompanhar suas receitas e despesas de forma simples, direto do celular — sem complicar o dia a dia.
+
+> **Projeto pessoal em desenvolvimento.** Este repositório é o canal oficial de distribuição do APK: cada versão publicada aqui é a versão para baixar e testar.
+
+## ⬇️ Download
+
+[**Baixar a versão mais recente do APK**](https://github.com/jegbk/minha-carteira-apk/releases/latest/download/Minha-Carteira.apk)
+
+Ou navegue pelas [releases publicadas](https://github.com/jegbk/minha-carteira-apk/releases) para baixar uma versão específica.
+
+| | |
+|---|---|
+| **Versão atual** | 1.5.2 |
+| **Publicada em** | 22/12/2026 |
+
+## 📲 Como instalar
+
+1. Toque no link de download acima e baixe o arquivo `Minha-Carteira.apk`.
+2. Abra o arquivo baixado no celular.
+3. Se o Android perguntar, **permita a instalação a partir desta fonte** (navegador/arquivos) — é o passo padrão para instalar um APK fora da Play Store.
+4. Toque em **Instalar** e aguarde a conclusão.
+5. Abra o app **Minha Carteira** na tela inicial e comece a usar.
+
+> 💡 **Dica:** o Android pode mostrar um aviso de que o app é de uma fonte externa. Isso é esperado para qualquer APK instalado fora da Play Store — baixe sempre apenas pelos links oficiais deste repositório.
+
+Para atualizar no futuro, baixe a nova versão pelo mesmo link e instale por cima da anterior.
+
+## ✅ Requisitos
+
+- **Android:** 7.0 (API 24) ou superior
+
+## ℹ️ Sobre o projeto
+
+O Minha Carteira é um projeto pessoal de desenvolvimento mobile Android, mantido por [@jegbk](https://github.com/jegbk), feito em **Python + Kivy** e empacotado com Buildozer. O código-fonte fica em repositório privado; este repositório público existe para distribuir o APK de forma simples e confiável, com histórico de versões nas releases.
+
+- Este app **não** é um produto financeiro, não oferece serviços bancários nem recomendações de investimento.
+- Por ser um projeto pessoal em evolução, recursos e visual podem mudar entre versões — as releases registram o que muda em cada publicação.
+
+## 🔒 Segurança e confiança
+
+- Baixe o APK **somente** pelos links oficiais acima (`github.com/jegbk/minha-carteira-apk`).
+- Não compartilhe seu APK por fontes não oficiais: uma cópia adulterada pode colocar seus dados em risco.
+- Em caso de dúvida sobre uma versão, volte à página de [releases](https://github.com/jegbk/minha-carteira-apk/releases) e baixe a mais recente.
+
+---
+
+Feito com Python e Kivy · Projeto pessoal de [jegbk](https://github.com/jegbk)
