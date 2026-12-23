@@ -1,0 +1,24 @@
+name: Sugerir uma melhoria
+description: Uma ideia para deixar o Minha Carteira melhor
+title: "[Sugestão] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qual problema isso resolveria?
+      description: Conte a situação do dia a dia, sem dados financeiros pessoais.
+    validations:
+      required: true
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Como você imagina a solução?
+      description: Descreva a ideia do seu jeito; não precisa ser técnica.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Você já tentou algum contorno?
+      description: Opcional. Ajuda a entender a urgência e o contexto.
