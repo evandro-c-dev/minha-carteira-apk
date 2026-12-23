@@ -22,13 +22,15 @@ Ou navegue pelas [releases publicadas](https://github.com/jegbk/minha-carteira-a
 ## ✨ O que o app faz
 
 - Ganhos e gastos por categoria, à vista ou parcelados, com vencimento opcional e recorrência.
+- Marque cada lançamento como **pago ou pendente** e receba um aviso no app das contas vencidas ou vencendo hoje.
 - Meta mensal de gastos e orçamentos por categoria, com alertas.
 - Fluxo de caixa, compromissos dos próximos meses e comparativo com o mês anterior.
 - Investimentos: aportes, retiradas e distribuição por tipo e instituição.
 - Busca no histórico e categorias personalizadas.
-- Importação de lançamentos em CSV/OFX.
-- Relatórios em PDF e Excel.
-- Tema claro/escuro, backup local e PIN opcional de abertura.
+- Importação de lançamentos em CSV/OFX, sem duplicar se você importar o mesmo extrato de novo.
+- Relatórios em PDF e Excel e exportação dos lançamentos em CSV.
+- Tema claro/escuro e backup local, com opção de exportar o backup **protegido por senha**.
+- Proteção opcional: PIN de abertura, desbloqueio pela credencial do aparelho (digital, padrão ou senha da tela) e **criptografia dos dados** guardados no celular.
 - Seus dados ficam no celular — veja a [política de privacidade](PRIVACIDADE.md).
 
 ## 📲 Como instalar
