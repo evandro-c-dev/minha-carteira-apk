@@ -17,7 +17,19 @@ App Android de controle financeiro pessoal para acompanhar suas receitas e despe
 
 [**Baixar a versão mais recente do APK**](https://github.com/jegbk/minha-carteira-apk/releases/latest/download/Minha-Carteira.apk)
 
-Ou navegue pelas [releases publicadas](https://github.com/jegbk/minha-carteira-apk/releases) para baixar uma versão específica.
+Ou navegue pelas [releases publicadas](https://github.com/jegbk/minha-carteira-apk/releases) para baixar uma versão específica. Cada release descreve o que mudou naquela versão.
+
+## ✨ O que o app faz
+
+- Ganhos e gastos por categoria, à vista ou parcelados, com vencimento opcional e recorrência.
+- Meta mensal de gastos e orçamentos por categoria, com alertas.
+- Fluxo de caixa, compromissos dos próximos meses e comparativo com o mês anterior.
+- Investimentos: aportes, retiradas e distribuição por tipo e instituição.
+- Busca no histórico e categorias personalizadas.
+- Importação de lançamentos em CSV/OFX.
+- Relatórios em PDF e Excel.
+- Tema claro/escuro, backup local e PIN opcional de abertura.
+- Seus dados ficam no celular — veja a [política de privacidade](PRIVACIDADE.md).
 
 ## 📲 Como instalar
 
@@ -35,18 +47,26 @@ Para atualizar no futuro, baixe a nova versão pelo mesmo link e instale por cim
 
 - **Android:** 7.0 (API 24) ou superior
 
+## 🔒 Privacidade e segurança
+
+- Seus dados financeiros ficam **no seu aparelho**; o app não pede cadastro.
+  Detalhes na [política de privacidade](PRIVACIDADE.md).
+- Baixe o APK **somente** pelos links oficiais acima (`github.com/jegbk/minha-carteira-apk`).
+- Não compartilhe seu APK por fontes não oficiais: uma cópia adulterada pode colocar seus dados em risco.
+- Em caso de dúvida sobre uma versão, volte à página de [releases](https://github.com/jegbk/minha-carteira-apk/releases) e baixe a mais recente.
+- Encontrou uma falha de segurança? Veja [SECURITY.md](SECURITY.md).
+
+## 💬 Suporte e sugestões
+
+- Achou um bug ou tem uma ideia? Abra uma [issue](https://github.com/jegbk/minha-carteira-apk/issues/new/choose) — há modelos prontos para bug e sugestão.
+- Não inclua dados financeiros pessoais nas issues.
+
 ## ℹ️ Sobre o projeto
 
 O Minha Carteira é um projeto pessoal de desenvolvimento mobile Android, mantido por [@jegbk](https://github.com/jegbk), feito em **Python + Kivy** e empacotado com Buildozer. O código-fonte fica em repositório privado; este repositório público existe para distribuir o APK de forma simples e confiável, com histórico de versões nas releases.
 
 - Este app **não** é um produto financeiro, não oferece serviços bancários nem recomendações de investimento.
 - Por ser um projeto pessoal em evolução, recursos e visual podem mudar entre versões — as releases registram o que muda em cada publicação.
-
-## 🔒 Segurança e confiança
-
-- Baixe o APK **somente** pelos links oficiais acima (`github.com/jegbk/minha-carteira-apk`).
-- Não compartilhe seu APK por fontes não oficiais: uma cópia adulterada pode colocar seus dados em risco.
-- Em caso de dúvida sobre uma versão, volte à página de [releases](https://github.com/jegbk/minha-carteira-apk/releases) e baixe a mais recente.
 
 ---
 
