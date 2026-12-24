@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Baixar a versão mais recente
-    url: https://github.com/jegbk/minha-carteira-apk/releases/latest
+    url: https://github.com/evandro-c-dev/minha-carteira-apk/releases/latest
     about: Antes de relatar um bug, confira se ele já foi corrigido na versão mais nova.
   - name: Política de privacidade
-    url: https://github.com/jegbk/minha-carteira-apk/blob/main/PRIVACIDADE.md
+    url: https://github.com/evandro-c-dev/minha-carteira-apk/blob/main/PRIVACIDADE.md
     about: Como o app trata os seus dados.
