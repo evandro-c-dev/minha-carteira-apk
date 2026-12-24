@@ -3,7 +3,7 @@
 _Última atualização: 23 de dezembro de 2026._
 
 O **Minha Carteira** é um app Android de controle financeiro pessoal, mantido
-por [@jegbk](https://github.com/jegbk) como projeto pessoal. Esta página
+por Evandro ([@evandro-c-dev](https://github.com/evandro-c-dev)) como projeto pessoal. Esta página
 explica, em linguagem simples, como o app trata os seus dados.
 
 ## Resumo
@@ -82,7 +82,7 @@ acesso aos seus outros arquivos pessoais.
 ## Dúvidas
 
 Encontrou algo estranho ou tem uma dúvida sobre privacidade? Abra uma
-[issue neste repositório](https://github.com/jegbk/minha-carteira-apk/issues),
+[issue neste repositório](https://github.com/evandro-c-dev/minha-carteira-apk/issues),
 sem incluir dados financeiros pessoais na mensagem.
 
 Se esta política mudar, a nova versão será publicada nesta mesma página, com a
