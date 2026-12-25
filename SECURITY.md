@@ -15,8 +15,8 @@ Se você encontrar uma falha de segurança:
 1. **Não publique** detalhes que exponham dados de usuários, nem anexe backup,
    PIN ou dados financeiros reais.
 2. Abra uma [issue](https://github.com/evandro-c-dev/minha-carteira-apk/issues)
-   descrevendo o problema de forma geral, a versão do app e o aparelho, para o
-   mantenedor poder reproduzir e corrigir.
+   descrevendo o problema de forma geral, a versão do app e o aparelho, para eu
+   conseguir reproduzir e corrigir.
 
 Como este é um projeto pessoal, não há prazo garantido de resposta, mas relatos
 de segurança têm prioridade sobre sugestões de melhoria.
@@ -24,6 +24,8 @@ de segurança têm prioridade sobre sugestões de melhoria.
 ## Boas práticas para quem usa
 
 - Mantenha o app atualizado pela release mais recente.
-- Guarde o arquivo de backup (JSON) em lugar seguro: ele não tem senha.
+- Se exportar o backup sem senha, guarde o arquivo em lugar seguro — quem
+  tiver o arquivo tem seus dados. Dá para exportar com senha nas
+  Configurações.
 - Se outras pessoas usam seu celular, ative o PIN de abertura nas
   Configurações do app.
