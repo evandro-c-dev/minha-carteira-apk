@@ -8,7 +8,7 @@ explica, em linguagem simples, como o app trata os seus dados.
 
 ## Resumo
 
-- Seus lançamentos, metas, orçamentos e investimentos ficam **no seu celular**,
+- Seus lançamentos, contas, transferências, metas, orçamentos e investimentos ficam **no seu celular**,
   na pasta privada do app.
 - O app **não pede cadastro** e **não envia seus dados financeiros para um
   servidor do desenvolvedor**.
