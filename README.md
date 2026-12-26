@@ -21,14 +21,18 @@ cada uma com o que mudou.
 
 ## O que tem no app
 
+- Contas separadas (PicPay, banco, dinheiro, reserva) com saldo de cada
+  uma, quanto está disponível para usar e quanto tem no total.
+- Transferência entre contas sem virar gasto ou ganho.
 - Ganhos e gastos por categoria, à vista ou parcelados, com vencimento e
-  repetição (semanal, mensal fixa etc.). Dá para marcar como pago/recebido
-  e o app avisa o que está vencido ou vencendo.
+  repetição (semanal, mensal fixa etc.), cada um na sua conta. Dá para
+  marcar pendente como pago ou recebido com um toque, conferindo valor,
+  conta e data, e o app avisa o que está vencido ou vencendo.
 - Meta mensal de gastos e limite por categoria, com alerta quando estoura.
 - Fluxo de caixa, compromissos dos próximos meses e comparativo entre meses.
 - Investimentos: aportes, retiradas e valor atual.
-- Histórico com busca, importação de extrato em CSV/OFX e exportação em
-  PDF, Excel e CSV.
+- Histórico com busca, importação de extrato em CSV/OFX para a conta certa
+  e exportação em PDF, Excel e CSV, com a conta em cada lançamento.
 - Backup local com opção de senha, PIN de abertura e criptografia dos
   dados no aparelho, para quem quiser ativar.
 - Tema claro e escuro.

@@ -1,6 +1,6 @@
 # Política de privacidade — Minha Carteira
 
-_Última atualização: 23 de dezembro de 2026._
+_Última atualização: 26 de dezembro de 2026._
 
 O **Minha Carteira** é um app Android de controle financeiro pessoal, mantido
 por Evandro ([@evandro-c-dev](https://github.com/evandro-c-dev)) como projeto pessoal. Esta página
@@ -25,6 +25,9 @@ Para funcionar, o app guarda localmente, no aparelho:
 - lançamentos de ganhos e gastos (descrição, valor, categoria, datas,
   parcelas, recorrências e se já foram pagos);
 - meta mensal, orçamentos por categoria e categorias personalizadas;
+- contas que você cadastra no app (nome, tipo, saldo de partida e se a
+  conta é reserva);
+- transferências entre essas contas;
 - investimentos e suas movimentações;
 - preferências, como o tema claro/escuro;
 - se você ativar o PIN de abertura, apenas um **hash** do PIN (não o PIN em
@@ -32,6 +35,10 @@ Para funcionar, o app guarda localmente, no aparelho:
   desbloqueio pode ser feito pela credencial do próprio aparelho (digital,
   padrão ou senha da tela), conferida pelo Android — o app não recebe nem
   guarda a sua digital ou a senha da tela.
+
+As contas do app são só registros seus, guardados no aparelho. Elas não têm
+ligação com banco nenhum: o app não sabe seu saldo real, só soma o que você
+lança.
 
 O backup automático do Android está desligado para o app. O app mantém cópias
 locais de segurança (últimos 5 backups) dentro da própria pasta privada, para
@@ -67,7 +74,9 @@ acesso aos seus outros arquivos pessoais.
 
 ## O que o app não faz
 
-- Não é um banco, não movimenta dinheiro e não acessa suas contas bancárias.
+- Não é um banco e não movimenta dinheiro de verdade. As contas dentro do
+  app são só uma forma de organizar seus lançamentos; elas não acessam nem
+  alteram suas contas bancárias.
 - Não oferece recomendações de investimento.
 - Não vende nem compartilha seus dados com terceiros.
 
