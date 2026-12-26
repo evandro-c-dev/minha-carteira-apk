@@ -11,6 +11,16 @@ o APK de cada versão; o código fica em repositório privado.
 É um projeto pessoal, em evolução: pode mudar de visual e de recursos
 entre versões, e não é produto financeiro nem recomenda investimento.
 
+## Como é o app
+
+<p>
+  <img src="media/screenshots/menu.png" width="240" alt="Resumo do mês">
+  <img src="media/screenshots/contas.png" width="240" alt="Suas contas">
+  <img src="media/screenshots/transferencia.png" width="240" alt="Transferência entre contas">
+</p>
+
+Prints com dados fictícios.
+
 ## Download
 
 [Baixar a versão mais recente](https://github.com/evandro-c-dev/minha-carteira-apk/releases/latest/download/Minha-Carteira.apk)
@@ -27,7 +37,7 @@ cada uma com o que mudou.
 - Ganhos e gastos por categoria, à vista ou parcelados, com vencimento e
   repetição (semanal, mensal fixa etc.), cada um na sua conta. Dá para
   marcar pendente como pago ou recebido com um toque, conferindo valor,
-  conta e data, e o app avisa o que está vencido ou vencendo.
+  conta e data, e o app mostra o que está vencido ou vencendo.
 - Meta mensal de gastos e limite por categoria, com alerta quando estoura.
 - Fluxo de caixa, compromissos dos próximos meses e comparativo entre meses.
 - Investimentos: aportes, retiradas e valor atual.
