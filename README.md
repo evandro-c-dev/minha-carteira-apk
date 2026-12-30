@@ -17,6 +17,7 @@ entre versões, e não é produto financeiro nem recomenda investimento.
   <img src="media/screenshots/menu.png" width="240" alt="Resumo do mês">
   <img src="media/screenshots/contas.png" width="240" alt="Suas contas">
   <img src="media/screenshots/transferencia.png" width="240" alt="Transferência entre contas">
+  <img src="media/screenshots/cartoes.png" width="240" alt="Cartões e fatura">
 </p>
 
 Prints com dados fictícios.
@@ -31,20 +32,17 @@ cada uma com o que mudou.
 
 ## O que tem no app
 
-- Contas separadas (PicPay, banco, dinheiro, reserva) com saldo de cada
-  uma, quanto está disponível para usar e quanto tem no total.
+- Contas separadas (PicPay, banco, dinheiro, reserva) com saldo de cada uma, quanto está disponível para usar e quanto tem no total.
 - Transferência entre contas sem virar gasto ou ganho.
-- Ganhos e gastos por categoria, à vista ou parcelados, com vencimento e
-  repetição (semanal, mensal fixa etc.), cada um na sua conta. Dá para
-  marcar pendente como pago ou recebido com um toque, conferindo valor,
-  conta e data, e o app mostra o que está vencido ou vencendo.
+- Cartões de crédito com limite usado e disponível, fatura aberta, fechada e próxima, e parcelas futuras.
+- Compra no cartão à vista ou parcelada, contando como gasto no mês da compra.
+- Pagar fatura total, parcial ou agendado saindo de uma conta, sem duplicar o gasto, e estorno sem apagar a compra do histórico.
+- Ganhos e gastos por categoria, à vista ou parcelados, com vencimento e repetição (semanal, mensal fixa etc.), cada um na sua conta. Dá para marcar pendente como pago ou recebido com um toque, conferindo valor, conta e data, e o app mostra o que está vencido ou vencendo.
 - Meta mensal de gastos e limite por categoria, com alerta quando estoura.
 - Fluxo de caixa, compromissos dos próximos meses e comparativo entre meses.
-- Investimentos: aportes, retiradas e valor atual.
-- Histórico com busca, importação de extrato em CSV/OFX para a conta certa
-  e exportação em PDF, Excel e CSV, com a conta em cada lançamento.
-- Backup local com opção de senha, PIN de abertura e criptografia dos
-  dados no aparelho, para quem quiser ativar.
+- Aplicações: registro de aportes, retiradas e valor atual do que você já investiu fora do app.
+- Histórico com busca, importação de extrato e de fatura em CSV/OFX para a conta ou o cartão certo e exportação em PDF, Excel e CSV.
+- Backup local com opção de senha, PIN de abertura e criptografia dos dados no aparelho, para quem quiser ativar.
 - Tema claro e escuro.
 
 ## Como instalar
