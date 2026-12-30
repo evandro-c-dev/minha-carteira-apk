@@ -1,6 +1,6 @@
 # Política de privacidade — Minha Carteira
 
-_Última atualização: 26 de dezembro de 2026._
+_Última atualização: 30 de dezembro de 2026._
 
 O **Minha Carteira** é um app Android de controle financeiro pessoal, mantido
 por Evandro ([@evandro-c-dev](https://github.com/evandro-c-dev)) como projeto pessoal. Esta página
@@ -8,7 +8,7 @@ explica, em linguagem simples, como o app trata os seus dados.
 
 ## Resumo
 
-- Seus lançamentos, contas, transferências, metas, orçamentos e investimentos ficam **no seu celular**,
+- Seus lançamentos, contas, transferências, cartões, faturas, metas, orçamentos e aplicações ficam **no seu celular**,
   na pasta privada do app.
 - O app **não pede cadastro** e **não envia seus dados financeiros para um
   servidor do desenvolvedor**.
@@ -28,13 +28,17 @@ Para funcionar, o app guarda localmente, no aparelho:
 - contas que você cadastra no app (nome, tipo, saldo de partida e se a
   conta é reserva);
 - transferências entre essas contas;
-- investimentos e suas movimentações;
+- cartões que você cadastra no app (nome, últimos 4 dígitos se você informar, limite, dia de fechamento e dia de vencimento);
+- compras no cartão, parcelas, faturas e pagamentos de fatura;
+- aplicações que você registra no app e suas movimentações (aportes e retiradas);
 - preferências, como o tema claro/escuro;
 - se você ativar o PIN de abertura, apenas um **hash** do PIN (não o PIN em
   texto), usado para conferir o código ao abrir o app. Se preferir, o
   desbloqueio pode ser feito pela credencial do próprio aparelho (digital,
   padrão ou senha da tela), conferida pelo Android — o app não recebe nem
   guarda a sua digital ou a senha da tela.
+
+Os cartões do app também são só registros seus, guardados no aparelho. O app não tem acesso ao seu cartão de verdade, não faz compra nem paga fatura por você: ele só soma o que você lança. O mesmo vale para as aplicações: o app registra e acompanha o que você já investiu fora dele, sem investir por você nem recomendar investimento.
 
 As contas do app são só registros seus, guardados no aparelho. Elas não têm
 ligação com banco nenhum: o app não sabe seu saldo real, só soma o que você

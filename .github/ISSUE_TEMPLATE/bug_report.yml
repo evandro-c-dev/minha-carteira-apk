@@ -30,8 +30,8 @@ body:
     id: versao-app
     attributes:
       label: Versão do app
-      description: 'Ex.: 2.0.0 (veja a release de onde baixou o APK).'
-      placeholder: "2.0.0"
+      description: 'Ex.: 2.0.1 (veja a release de onde baixou o APK).'
+      placeholder: "2.0.1"
     validations:
       required: true
   - type: input
