@@ -1,6 +1,6 @@
 # Política de privacidade — Minha Carteira
 
-_Última atualização: 30 de dezembro de 2026._
+_Última atualização: 2 de janeiro de 2027._
 
 O **Minha Carteira** é um app Android de controle financeiro pessoal, mantido
 por Evandro ([@evandro-c-dev](https://github.com/evandro-c-dev)) como projeto pessoal. Esta página
@@ -8,7 +8,7 @@ explica, em linguagem simples, como o app trata os seus dados.
 
 ## Resumo
 
-- Seus lançamentos, contas, transferências, cartões, faturas, metas, orçamentos e aplicações ficam **no seu celular**,
+- Seus lançamentos, contas, transferências, cartões, faturas, metas, orçamentos, objetivos, dívidas e aplicações ficam **no seu celular**,
   na pasta privada do app.
 - O app **não pede cadastro** e **não envia seus dados financeiros para um
   servidor do desenvolvedor**.
@@ -30,6 +30,8 @@ Para funcionar, o app guarda localmente, no aparelho:
 - transferências entre essas contas;
 - cartões que você cadastra no app (nome, últimos 4 dígitos se você informar, limite, dia de fechamento e dia de vencimento);
 - compras no cartão, parcelas, faturas e pagamentos de fatura;
+- objetivos que você cria no app (nome, quanto quer juntar, prazo opcional e quanto já guardou) e as movimentações de guardar e retirar;
+- dívidas que você cadastra no app (para quem você deve, quanto deve no total, valor da parcela, vencimentos e pagamentos);
 - aplicações que você registra no app e suas movimentações (aportes e retiradas);
 - preferências, como o tema claro/escuro;
 - se você ativar o PIN de abertura, apenas um **hash** do PIN (não o PIN em
@@ -63,7 +65,9 @@ deles fora do seu celular.
   a senha é **obrigatória** na exportação. Um backup sem senha é um JSON
   legível: qualquer pessoa com acesso ao arquivo pode ler seus lançamentos.
   Guarde-o em lugar seguro, não o compartilhe e não esqueça a senha — sem
-  ela, um backup protegido não pode ser importado.
+  ela, um backup protegido não pode ser importado. Um backup feito numa
+  versão nova do app pode não abrir numa versão antiga, porque a versão
+  antiga não conhece os dados novos (como objetivos e dívidas).
 - **Importação (JSON, CSV e OFX):** o app lê apenas o arquivo que você
   selecionar no seletor do Android.
 - **PDF, Excel e CSV:** os relatórios são gerados no aparelho e salvos onde
