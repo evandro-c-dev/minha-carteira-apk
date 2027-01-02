@@ -40,6 +40,9 @@ cada uma com o que mudou.
 - Ganhos e gastos por categoria, à vista ou parcelados, com vencimento e repetição (semanal, mensal fixa etc.), cada um na sua conta. Dá para marcar pendente como pago ou recebido com um toque, conferindo valor, conta e data, e o app mostra o que está vencido ou vencendo.
 - Meta mensal de gastos e limite por categoria, com alerta quando estoura.
 - Fluxo de caixa, compromissos dos próximos meses e comparativo entre meses.
+- Previsão e Posso gastar: o cartão Posso gastar mostra quanto dá para gastar nos próximos 30 dias sem mexer na reserva, e a página Previsão mostra a projeção dia a dia, os compromissos e as entradas previstas, a folga e o Como calculamos. Dá para simular um gasto numa conta ou num cartão só como teste, sem salvar nem lançar. Previsão é estimativa a partir do que você lançou, não certeza.
+- Objetivos: guardar dinheiro para uma coisa com nome e valor, acompanhando quanto já guardou e quanto falta. Guardar não é gasto e retirar não é ganho: o guardado sai do disponível e do Posso gastar, mas continua no saldo total. Objetivo é diferente da meta de gastos, que só limita quanto gastar no mês.
+- Dívidas: cadastrar para quem você deve, quanto deve no total e as parcelas, acompanhar o saldo devedor e pagar parcela ou quitar saindo de uma conta, uma única vez, sem duplicar uma compra já lançada. Juros e multa só entram se você lançar.
 - Aplicações: registro de aportes, retiradas e valor atual do que você já investiu fora do app.
 - Histórico com busca, importação de extrato e de fatura em CSV/OFX para a conta ou o cartão certo e exportação em PDF, Excel e CSV.
 - Backup local com opção de senha, PIN de abertura e criptografia dos dados no aparelho, para quem quiser ativar.
