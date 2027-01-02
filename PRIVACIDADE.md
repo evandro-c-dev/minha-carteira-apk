@@ -33,7 +33,10 @@ Para funcionar, o app guarda localmente, no aparelho:
 - objetivos que você cria no app (nome, quanto quer juntar, prazo opcional e quanto já guardou) e as movimentações de guardar e retirar;
 - dívidas que você cadastra no app (para quem você deve, quanto deve no total, valor da parcela, vencimentos e pagamentos);
 - aplicações que você registra no app e suas movimentações (aportes e retiradas);
-- preferências, como o tema claro/escuro;
+- preferências, como o tema claro/escuro e a folga da previsão;
+- a previsão do app (quanto posso gastar) é calculada no próprio aparelho,
+  a partir dos lançamentos, contas, cartões, objetivos e dívidas que você
+  já registrou — nenhum dado novo é criado nem enviado para calculá-la;
 - se você ativar o PIN de abertura, apenas um **hash** do PIN (não o PIN em
   texto), usado para conferir o código ao abrir o app. Se preferir, o
   desbloqueio pode ser feito pela credencial do próprio aparelho (digital,
